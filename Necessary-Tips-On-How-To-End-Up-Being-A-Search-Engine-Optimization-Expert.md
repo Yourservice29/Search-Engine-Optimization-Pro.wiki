@@ -1,4 +1,4 @@
-_**You do not have to hire at some point to do any seo (SEO) benefit you. This post details the important suggestions that you could make use of so that you could become a [white hat SEO expert https://newappsagency.com/white-hat-seo-expert](https://newappsagency.com) and swiftly enhance your website ranking on search engines.**_
+_**You do not have to hire at some point to do any seo (SEO) benefit you. This post details the important suggestions that you could make use of so that you could become a [white hat SEO expert](https://newappsagency.com) and swiftly enhance your website ranking on search engines.**_
 
 ***
 
