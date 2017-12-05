@@ -1,5 +1,5 @@
 
-A write-up concerning just what you need to have a look at about an SEO specialist or business before you decide to employ them to optimize your internet site.
+_**A write-up concerning just what you need to have a look at about an SEO specialist or business before you decide to employ them to optimize your internet site.**_
 
 There is a great deal of Search Engine Optimization specialists on the internet, and before you hire a Search Engine Optimization specialist or firm to enhance your site for you, there are some points you have to consider. This is since there are a lot of companies have expanded the definition of Search Engine Optimization to include positions that you do not require (however they will indeed offer them to you anyhow.).
 
